@@ -8,7 +8,10 @@ Why are we creating a logger? This logger can be used for two things: To log web
 
 I'm not going to go into much detail on this code (because logging is boring), but basically this logger just formats logs in a consumable format for Bunyan and uses Bunyan to log them to the locations specified earlier in our config.
 
-Create a `util` folder inside the `serer` folder and then paste the code below into a `logger.js` file inside that folder. Then continue on to [[Create Logger Middleware|CreateLoggerMiddleware]] 
+The code below uses the `bunyan` package, so let's install that first:  
+`npm install bunyan --save`
+
+Now, create a `util` folder inside the `serer` folder and then paste the code below into a `logger.js` file inside that folder. Then continue on to [[Create Logger Middleware|CreateLoggerMiddleware]] 
 
 ```
 "use strict"
