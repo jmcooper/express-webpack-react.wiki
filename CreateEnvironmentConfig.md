@@ -1,4 +1,5 @@
 # Creating an Express Server (Cont.)
+Go back to [[Create Configuration|CreateConfig]] | Continue on to [[Create a Logger|CreateALogger]] 
 
 ### Create Environment Config
 Create a `.env` file in the root of your project dir (not in the `server` dir) and paste in the values at the bottom of this page. This will hold environment variables that we can replace in each environment (dev, stage, prod, etc.).
@@ -65,3 +66,5 @@ SEGMENT_WRITE_KEY=GetFromLastPass
 SHUTDOWN_TIMEOUT=0 
 URL_MOUNT_POINT=/my-context
 ```
+
+Continue on to [[Create a Logger|CreateALogger]]
