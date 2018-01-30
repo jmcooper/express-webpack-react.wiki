@@ -18,7 +18,7 @@ const server = app.listen(config.server.port, config.server.host, function() {
 ```
 The `app` is the express app that is setup in app.js which we'll create next. The rest of the code below is just for graceful handling of server shutdowns and ahndling uncaught exceptions and promise rejections.
 
-You'll also notice some imports here that don't exist yet.  We'll create that next. 
+You'll also notice some imports here that don't exist yet.  We'll create them next. 
 
 Go ahead and paste this code into `server/index.js` and then continue on to [[Create Configuration|CreateConfig]]:
 ```
