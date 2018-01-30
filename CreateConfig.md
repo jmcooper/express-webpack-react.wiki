@@ -11,7 +11,7 @@ We need to install dotenv, so run this in a terminal from your project dir:
 
 You'll become familiar with each of these config values as we use them later on.
 
-After you paste the code below into `config.js`. Continue on to [[Create Environment Config|[CreateEnvironmentConfig]] 
+After you paste the code below into `config.js`. Continue on to [[Create Environment Config|CreateEnvironmentConfig]] 
 ```
 const path = require('path')
 const dotenv = require('dotenv')
