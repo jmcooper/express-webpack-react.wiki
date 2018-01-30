@@ -1,6 +1,6 @@
 # Creating an Express Server (Cont.)
 
-###Creating Config
+###Creating Config  
 Our server imported `config.js` that doesn't exist yet. Let's create that. It's important that we have a centralized place to easily change our config, especially because some parts of that config will change from environment to environment (dev, stage, prod, etc.).  
 
 To start with, create a `.config.js` file in the root of your project (*not* in the `server` folder).  Then paste the code below into it. Notice that we're importing `dotenv`; this let's us create a `.env` file in the root of our project that will hold environment specific values and can be replaced in each environment. We'll create that next. 
