@@ -18,13 +18,15 @@ const server = app.listen(config.server.port, config.server.host, function() {
 ```
 The `app` is the express app that is setup in app.js which we'll create next. The rest of the code below is just for graceful handling of server shutdowns and ahndling uncaught exceptions and promise rejections.
 
+You'll also notice some imports here that don't exist yet.  We'll create that next. 
+
 Go ahead and paste this code into `server/index.js` and then continue on to [[Create Configuration|CreateConfig]]:
 ```
 'use strict'
 
-const config = require('../config')
-const logger = require('./util/logger')
-const app = require('./app')
+import config from '../config'
+import logger from './util/logger'
+import app from './app'
 
 const SHUTDOWN_DELAY_WHILE_LOG_WRITES_FINISH = 15
 
