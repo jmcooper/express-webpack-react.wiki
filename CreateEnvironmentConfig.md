@@ -1,6 +1,6 @@
-#Creating an Express Server (Cont.)
+# Creating an Express Server (Cont.)
 
-###Create Environment Config
+### Create Environment Config
 Create a `.env` file in the root of your project dir (not in the `server` dir) and paste in the values at the bottom of this page. This will hold environment variables that we can replace in each environment (dev, stage, prod, etc.).
 
 Let's take some time to review each of these environment variables.
