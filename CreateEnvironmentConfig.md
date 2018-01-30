@@ -48,6 +48,7 @@ This timeout is used to allow for graceful shutdown of your server. In dev you w
 **URL_MOUNT_POINT**
 The relative url where your app will run. For example, not all apps run at the root (i.e. `http://foo.my-domain.com`) some may run at a mount point like `http://foo.my-domain.com/my-app`).
 
+After you paste the code below into `.env`, Continue on to [[Create a Logger|CreateALogger]]
 ```
 AUTH_COOKIES=PsJwt-local
 AUTH_SIGNIN_URL=https://app-dev.pluralsight.com/id
