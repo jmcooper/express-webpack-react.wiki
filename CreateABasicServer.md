@@ -1,4 +1,6 @@
 # Creating an Express Server
+Go back to [Getting Started](https://github.com/jmcooper/express-webpack-react/wiki) | Continue to [[Create Configuration|CreateConfig]]
+
 _We want to create an express server that will serve our the react app and static resources. This isn't an express app for hosting the API our react app will use, this is to actually host and serve up our react SPA._
 
 _Note:_ You might wonder why we wouldn't just use create-react-app or why we're including an express server instead of just hosting our react app on an existing webserver.  The reason: Serving your app from your own express app gives you lots of flexibility to do a lot of server-side work such as server-side authentication, pre-loading data to be served with your SPA, etc.
@@ -16,7 +18,7 @@ const server = app.listen(config.server.port, config.server.host, function() {
 ```
 The `app` is the express app that is setup in app.js which we'll create next. The rest of the code below is just for graceful handling of server shutdowns and ahndling uncaught exceptions and promise rejections.
 
-Go ahead and paste this code into `server/index.js` and then click the link at the bottom of the page to continue to the next section:
+Go ahead and paste this code into `server/index.js` and then continue on to [[Create Configuration|CreateConfig]]:
 ```
 'use strict'
 
@@ -90,4 +92,5 @@ function shutdownServer() {
 
 module.exports = server
 ```
-Continue on to [[Create the express app|CreateExpressApp]]
+
+Go back to [Getting Started](https://github.com/jmcooper/express-webpack-react/wiki) | Continue to [[Create Configuration|CreateConfig]]
