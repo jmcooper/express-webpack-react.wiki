@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)
-Go back to [[Create an Express Server|CreateAnExpressServer]] | Continue on to [[Create Environment Config|CreateEnvironmentConfig]] 
+Go back to [[Create an Express Server|Create an Express Server]] | Continue on to [[Create Environment Config|Create Environment Config]] 
 
 ### Creating Config  
 Our server imported `config.js` that doesn't exist yet. Let's create that. It's important that we have a centralized place to easily change our config, especially because some parts of that config will change from environment to environment (dev, stage, prod, etc.).  
