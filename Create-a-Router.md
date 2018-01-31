@@ -13,6 +13,9 @@ import config from '../config'
 import newRelicMiddleware from './middleware/newrelic'
 ```
 
+Then, if New Relic is enabled we need to get an instance of `newrelict` to pass to our view later on:  
+`const newRelic = config.newRelic.enabled ? require('newrelic') : undefined` 
+
 Now we just need to create an express router:  
 `const router = express.Router()`
 
@@ -37,7 +40,7 @@ router.get('/test500', (req, res, next) => {
 })
 ``` 
 
-Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how we tell Express to render a view using the view engine we already configured (`pug').  Notice that the render function takes two parameters: The first is the name of of the view and the second is an object that contains data that can be rendered in the view by the view template. We're passing in two items for use with analytics tracking: an Adobe DTM url and segment configuration. We're also passing on config for prism which is the UI wrapper that we use at Pluralsight; for your own site you won't need this.
+Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how we tell Express to render a view using the view engine we already configured (`pug').  Notice that the render function takes two parameters: The first is the name of of the view and the second is an object that contains data that can be rendered in the view by the view template. We're passing in three items for use with analytics tracking: an Adobe DTM url, newrelic, and segment configuration. We're also passing on config for prism which is the UI wrapper that we use at Pluralsight; for your own site you won't need this.  Notice that empty initialState object? That's a place where we could insert some data that we want to be pulled in to our initial redux state. In our view we'll create a global JavaScript variable that we can pull into our redux store when we create it client-side.
 
 ```
 router.get('*',
@@ -45,6 +48,7 @@ router.get('*',
   function(req, res) {
     res.render('index', {
       dtmUrl: config.externalContexts.adobe.dtmUrl,
+      newrelic,
       segment: config.segment,
       initialState: {
         //This initialState object can be used to populate Redux state with initial values on app load
