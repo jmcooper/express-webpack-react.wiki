@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)
-Go back to [[Create Environment Config|CreateEnvironmentConfig]] | Continue on to [[Create Logger Middleware|CreateLoggerMiddleware]] 
+Go back to [[Create Environment Config|Create Environment Config]] | Continue on to [[Create Logger Middleware|Create Logger Middleware]] 
 
 ### Create a Logger
 When we created our `server/index.js`, it imported a logger that didn't exist so let's create that. 
