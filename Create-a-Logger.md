@@ -11,7 +11,7 @@ I'm not going to go into much detail on this code (because logging is boring), b
 The code below uses the `bunyan` package, so let's install that first:  
 `npm install bunyan --save`
 
-Now, create a `util` folder inside the `serer` folder and then paste the code below into a `logger.js` file inside that folder. Then continue on to [[Create Logger Middleware|CreateLoggerMiddleware]] 
+Now, create a `util` folder inside the `serer` folder and then paste the code below into a `logger.js` file inside that folder. Then continue on to [[Create Logger Middleware|Create Logger Middleware]] 
 
 ```
 "use strict"
