@@ -1,0 +1,40 @@
+# Creating an Express Server (Cont.)
+Go back to [[Create a Router|Create a Router]] | Continue on to [[Create an Index View]]
+
+### Create a Router
+In the last step we created an express app that imported a router we hadn't yet created, so let's create that now. The router will define all endpoints for our server. Since this is a server for a single-page app, there's really just one key route -- the one that serves our index file.  We'll create that plus a couple others we'll use.
+
+First we need to import a few things:  
+```
+import express from 'express'
+import path from 'path'
+
+import config from '../config'
+import newRelicMiddleware from './middleware/newrelic'
+```
+
+Now we just need to create an express router:  
+`const router = express.Router()`
+
+Next we just need to tell our router to serve the static files (js, css, images) that will be created by our webpack build process. When we setup webpack, it will publish the files to the directory we configured at `config.assets.publicDir`.  This is really just for when we run the server in development mode since we'll get the assets from a CDN in production.  Anyhow, go ahead and add this line to allow our server to serve our local assets:  
+`router.use('/assets', express.static(config.assets.publicDir))`
+
+Now we'll configure a route for when our user logs out. This will actually be a redirect because we're going to let a different system handle authorization for us. Notice that we're also injecting our New Relic middleware so that, in New Relic, we can see the traffic that hits this endpoint.  
+```
+router.get(
+  '/signout',
+  newRelicMiddleware.injectControllerName('Signout'),
+  function(req, res) {
+    res.redirect(config.auth.signoutUrl)
+  }
+)
+``` 
+
+It's handy to have a URL that you can hit in order to test your error handling and logging. So we'll create an endpoint that just throws an error so we can test that:  
+```
+router.get('/test500', (req, res, next) => {
+  next(new Error('This is a fake error for testing the 500 error page.'))
+})
+``` 
+
+Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how you tell Express to render a view using your view engine.
