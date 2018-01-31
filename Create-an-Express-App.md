@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)  
-Go back to [[Creating NewRelic Middleware|Create New Relic Middleware]] | Continue on to [[Creating a Router|Creating a Router]]
+Go back to [[Creating NewRelic Middleware|Create New Relic Middleware]] | Continue on to [[Create a Router|Create a Router]]
 
 ### Create an Express App
 The term `app` here might be a little misleading, but that is the commonly used term for what we're going to create here -- it is the heart of our Express web server.  There's a lot here, so we'll take it piece-by-piece. You can follow along pasting in each bit of code as we create this file, but I've also included the final resulting file at the bottom of this page.
@@ -91,7 +91,7 @@ app.use(require('./middleware/server-error'))
 And then finally, we just need to export this app that we've created:  
 `export default app`
 
-Cool, that takes care of configuring our app except that we still need to create that router and each of those middlewares.  Below is the entire contents of the file we've built above if you need it for reference. Now let's continue on to [[Creating a Router|CreatingARouter]] since we've imported it above and it doesn't exist yet.
+Cool, that takes care of configuring our app except that we still need to create that router and each of those middlewares.  Below is the entire contents of the file we've built above if you need it for reference. Now let's continue on to [[Creating a Router|Create a Router]] since we've imported it above and it doesn't exist yet.
 
 ```
 import path from 'path'
