@@ -37,6 +37,21 @@ router.get('/test500', (req, res, next) => {
 })
 ``` 
 
-Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how we tell Express to render a view using the view engine we already configured (`pug').  Notice that the render function takes two parameters: The first is the name of of the view and the second is an object that contains data that can be rendered in the view by the view template.  
+Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how we tell Express to render a view using the view engine we already configured (`pug').  Notice that the render function takes two parameters: The first is the name of of the view and the second is an object that contains data that can be rendered in the view by the view template. We're passing in two items for use with analytics tracking: an Adobe DTM url and segment configuration. We're also passing on config for prism which is the UI wrapper that we use at Pluralsight; for your own site you won't need this.
+
 ```
+router.get('*',
+  newRelicMiddleware.injectControllerName(`${config.appName}-UI`),
+  function(req, res) {
+    res.render('index', {
+      dtmUrl: config.externalContexts.adobe.dtmUrl,
+      segment: config.segment,
+      initialState: {
+        //This initialState object can be used to populate Redux state with initial values on app load
+      },
+      prism: config.prism,
+    })
+  }
+)
+
 ```
