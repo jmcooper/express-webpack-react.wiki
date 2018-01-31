@@ -20,7 +20,7 @@ The `app` is the express app that is setup in app.js which we'll create next. Th
 
 You'll also notice some imports here that don't exist yet.  We'll create them next. 
 
-Go ahead and paste this code into `server/index.js` and then continue on to [[Create Configuration|CreateConfig]]:
+Go ahead and paste this code into `server/index.js` and then continue on to [[Create Configuration|Create Config]]:
 ```
 'use strict'
 
