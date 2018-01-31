@@ -11,7 +11,7 @@ You'll notice we're exporting two functions `injectRequestId()` and `injectContr
 There are other things we'll use NewRelic for that this middleware doesn't do -- in fact, you may have missed it, but we already used newrelic in the `server/index.js` file we created earlier.  But, we didn't install the newrelic package then, so let's do it now:  
 `npm install newrelic --save`
 
-Now go ahead and create a `newrelic.js` file inside the `middleware` folder and paste the code below.  After pasting in this code, continue on to [[Create an Express App|CreateAnExpressApp]]
+Now go ahead and create a `newrelic.js` file inside the `middleware` folder and paste the code below.  After pasting in this code, continue on to [[Create an Express App|Create an Express App]]
 ```
 const config = require('../../config')
 const newrelic = config.newRelic.enabled ? require('newrelic') : undefined
