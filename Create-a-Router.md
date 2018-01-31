@@ -53,5 +53,8 @@ router.get('*',
     })
   }
 )
-
 ```
+Ok, our router is all configured, now we just need to export it:  
+`module.exports = router`
+
+That's it for configuring our router. Continue on to [[Create an index.html pug template|Create a Pug Template]]
