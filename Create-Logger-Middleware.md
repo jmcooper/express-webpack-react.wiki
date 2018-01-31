@@ -9,7 +9,7 @@ The code below uses the `express-bunyan-logger` package, so let's install that:
 
 This code also isn't very interesting, so I'm not going to describe it. Feel free to dig into it if you'd like, just know that we'll use this middleware later to handle all our logging needs.
 
-Create a `middleware` folder inside the `server` folder and then paste the code below into a new `logger.js` file inside that folder.  Once you've pasted in the code below, continue on to [[Create NewRelic Middleware|CreateNewRelicMiddleware]].
+Create a `middleware` folder inside the `server` folder and then paste the code below into a new `logger.js` file inside that folder.  Once you've pasted in the code below, continue on to [[Create NewRelic Middleware|Create New Relic Middleware]].
 ```
 'use strict'
 
