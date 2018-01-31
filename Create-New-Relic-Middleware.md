@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)
-Go back to [[Create Logger Middleware|CreateLoggerMiddleware]] | Continue on to [[Create an Express App|CreateAnExpressApp]]
+Go back to [[Create Logger Middleware|Create Logger Middleware]] | Continue on to [[Create an Express App|Create an Express App]]
 
 ### Create NewRelic Middleware
 Since we're in the middleware folder, let's create another middleware we'll need. NewRelic is a service that let's view, measure, and alert on the health of your system. It is a paid product so you'll need a license key to use it, if you don't want to uses NewRelic you can skip this step. To use it, we're going to create another middleware like we did with our logger.
