@@ -1,5 +1,5 @@
 # Creating an Express Server
-Go back to [Getting Started](https://github.com/jmcooper/express-webpack-react/wiki) | Continue to [[Create Configuration|CreateConfig]]
+Go back to [Getting Started](https://github.com/jmcooper/express-webpack-react/wiki) | Continue to [[Create Configuration|Create Config]]
 
 _We want to create an express server that will serve our the react app and static resources. This isn't an express app for hosting the API our react app will use, this is to actually host and serve up our react SPA._
 
