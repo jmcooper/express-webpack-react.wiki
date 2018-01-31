@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)
-Go back to [[Create Configuration|CreateConfig]] | Continue on to [[Create a Logger|CreateALogger]] 
+Go back to [[Create Configuration|Create Config]] | Continue on to [[Create a Logger|Create a Logger]] 
 
 ### Create Environment Config
 Create a `.env` file in the root of your project dir (not in the `server` dir) and paste in the values at the bottom of this page. This will hold environment variables that we can replace in each environment (dev, stage, prod, etc.).
