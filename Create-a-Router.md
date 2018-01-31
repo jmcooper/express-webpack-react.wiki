@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)
-Go back to [[Create a Router|Create a Router]] | Continue on to [[Create an Index View]]
+Go back to [[Create an Express App|Create an Express App]] | Continue on to [[Create an Index View]]
 
 ### Create a Router
 In the last step we created an express app that imported a router we hadn't yet created, so let's create that now. The router will define all endpoints for our server. Since this is a server for a single-page app, there's really just one key route -- the one that serves our index file.  We'll create that plus a couple others we'll use.
