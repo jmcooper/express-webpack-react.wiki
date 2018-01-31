@@ -37,4 +37,5 @@ router.get('/test500', (req, res, next) => {
 })
 ``` 
 
-Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how you tell Express to render a view using your view engine.
+Ok, now for the real meat of our router. This next endpoint will handle all other requests, and regardless of what the URL is at this point (notice it is using `*` for the url), it will return the main `index.html` file that contains our react SPA. You'll notice that it is calling `res.render`, this is how we tell Express to render a view using the view engine we already configured (`pug').  Notice that the render function takes two parameters: The first is the name of of the view and the second is an object that contains data that can be rendered in the view by the view template.
+
