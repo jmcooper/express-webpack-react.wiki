@@ -1,5 +1,5 @@
 # Creating an Express Server (Cont.)  
-Go back to [[Create a Logger|Create a Logger]] | Continue on to [[Create NewRelic Middleware|Create New Relic Middleware]] 
+Go back to [[Create a Logger|Create a Logger]] | Continue on to [[Create NewRelic Middleware]] 
 
 ### Create Logger Middleware  
 What's middleware? Basically middleware is a bit of code that can be easily inserted into the execution flow of an Express webserver request. In other words, if I have a GET endpoint that returns data, I could inject a logger middleware into the middle of that request so that it does the logging and then continues on with it's normal business.  You'll see how to do this in soon when we setup our express app.
@@ -9,7 +9,7 @@ The code below uses the `express-bunyan-logger` package, so let's install that:
 
 This code also isn't very interesting, so I'm not going to describe it. Feel free to dig into it if you'd like, just know that we'll use this middleware later to handle all our logging needs.
 
-Create a `middleware` folder inside the `server` folder and then paste the code below into a new `logger.js` file inside that folder.  Once you've pasted in the code below, continue on to [[Create NewRelic Middleware|Create New Relic Middleware]].
+Create a `middleware` folder inside the `server` folder and then paste the code below into a new `logger.js` file inside that folder.  Once you've pasted in the code below, continue on to [[Create NewRelic Middleware]].
 ```
 'use strict'
 
